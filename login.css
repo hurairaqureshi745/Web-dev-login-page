@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background-color: #1e293b; 
+    height: 100vh;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+header h1 {
+    font-size: 1.8rem;
+    color: #fbbf24; 
+    margin-bottom: 25px;
+    text-align: center;
+}
+.login-card {
+    background-color: #0f172a; 
+    width: 340px; 
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); 
+    border: 1px solid #334155;
+    text-align: center;
+}
+.login-card h2 {
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+.form-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #fbbf24;
+    font-weight: 600;
+}
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #fff;
+    outline: none;
+}
+input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+input:focus {
+    border-color: #fbbf24;
+}
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 12px;
+}
+.form-options a {
+    text-decoration: none;
+    color: #fbbf24;
+    transition: 0.3s;
+}
+.form-options a:hover {
+    color: #ffffff;
+}
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #fbbf24; 
+    color: #0f172a; 
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+}
+button[type="submit"]:hover {
+    background-color: #e6a200; 
+    transform: translateY(-3px); 
+    box-shadow: 0 5px 15px rgba(251, 191, 36, 0.3); 
+}
+footer {
+    margin-top: 25px;
+    color: #ffffff;
+    font-size: 11px;
+    text-align: center;
+}
